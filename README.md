@@ -1,2 +1,3 @@
 # moazzam-khan
-this is my first projec
+this is my first repository
+
